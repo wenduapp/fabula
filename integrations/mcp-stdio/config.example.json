@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "fabula": {
+      "command": "node",
+      "args": ["/absolute/path/to/fabula/integrations/mcp-stdio/fabula-mcp-stdio.mjs"],
+      "env": {
+        "FABULA_MCP_URL": "http://127.0.0.1:8081/api/mcp",
+        "FABULA_API_KEY": "<your-fabula-api-key>"
+      }
+    }
+  }
+}

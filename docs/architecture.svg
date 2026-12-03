@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Fabula architecture</title>
+  <desc id="desc">Agents and the web client connect to the Fabula Node server, which validates requests and uses Supabase PostgreSQL with RLS for workflows, events, memory, evidence, audit, and usage.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+    <style>
+      .title{font:700 30px system-ui,sans-serif;fill:#0f172a}.sub{font:16px system-ui,sans-serif;fill:#475569}
+      .head{font:600 18px system-ui,sans-serif;fill:#0f172a}.body{font:15px system-ui,sans-serif;fill:#334155}
+      .box{fill:#fff;stroke:#cbd5e1;stroke-width:1.5;rx:16}.accent{fill:#eef2ff;stroke:#818cf8;stroke-width:1.5;rx:16}
+      .line{fill:none;stroke:#475569;stroke-width:2;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <text x="600" y="52" text-anchor="middle" class="title">Fabula · Shared memory and state for agents</text>
+  <text x="600" y="82" text-anchor="middle" class="sub">Explicit state operations · Append-only events · Evidence-backed memory · Workspace isolation</text>
+
+  <rect x="60" y="130" width="250" height="110" class="box"/>
+  <text x="185" y="168" text-anchor="middle" class="head">Web client</text>
+  <text x="185" y="198" text-anchor="middle" class="body">Chinese single-page UI</text>
+  <text x="185" y="222" text-anchor="middle" class="body">Session cookie</text>
+
+  <rect x="60" y="300" width="250" height="160" class="box"/>
+  <text x="185" y="338" text-anchor="middle" class="head">AI agents</text>
+  <text x="185" y="370" text-anchor="middle" class="body">Research · Coding · Content</text>
+  <text x="185" y="396" text-anchor="middle" class="body">REST API or MCP</text>
+  <text x="185" y="422" text-anchor="middle" class="body">X-API-Key + scopes</text>
+
+  <rect x="410" y="190" width="330" height="220" class="accent"/>
+  <text x="575" y="230" text-anchor="middle" class="head">Fabula · Node.js 22</text>
+  <text x="575" y="268" text-anchor="middle" class="body">HTTP server + static UI</text>
+  <text x="575" y="296" text-anchor="middle" class="body">Workspace authorization</text>
+  <text x="575" y="324" text-anchor="middle" class="body">State operation validation</text>
+  <text x="575" y="352" text-anchor="middle" class="body">Evidence validation</text>
+  <text x="575" y="380" text-anchor="middle" class="body">MCP JSON-RPC tools</text>
+
+  <path d="M310 185 H410" class="line"/>
+  <path d="M310 380 H410" class="line"/>
+
+  <rect x="840" y="130" width="300" height="450" class="box"/>
+  <text x="990" y="170" text-anchor="middle" class="head">Supabase PostgreSQL</text>
+  <text x="990" y="198" text-anchor="middle" class="body">Row Level Security</text>
+  <line x1="865" y1="218" x2="1115" y2="218" stroke="#e2e8f0"/>
+  <text x="870" y="252" class="head">Workspace domain</text>
+  <text x="870" y="280" class="body">profiles · workspaces · members</text>
+  <text x="870" y="308" class="body">agents · api_keys (hash only)</text>
+  <line x1="865" y1="330" x2="1115" y2="330" stroke="#e2e8f0"/>
+  <text x="870" y="364" class="head">Shared work</text>
+  <text x="870" y="392" class="body">workflows · events · memories</text>
+  <text x="870" y="420" class="body">memory_evidence</text>
+  <line x1="865" y1="442" x2="1115" y2="442" stroke="#e2e8f0"/>
+  <text x="870" y="476" class="head">Governance</text>
+  <text x="870" y="504" class="body">audit_logs · usage_events</text>
+  <text x="870" y="532" class="body">query_logs · demo_sessions</text>
+
+  <path d="M740 300 H840" class="line"/>
+  <text x="790" y="282" text-anchor="middle" class="sub">validated RPC</text>
+
+  <rect x="410" y="480" width="330" height="130" class="box"/>
+  <text x="575" y="516" text-anchor="middle" class="head">Write invariants</text>
+  <text x="575" y="548" text-anchor="middle" class="body">State changes only via state_ops</text>
+  <text x="575" y="576" text-anchor="middle" class="body">Memory requires Event + Evidence</text>
+  <text x="575" y="600" text-anchor="middle" class="body">Audit and usage are automatic</text>
+  <path d="M575 480 V410" class="line"/>
+
+  <text x="600" y="674" text-anchor="middle" class="sub">Trust boundary: the browser never receives database credentials or stored API Key plaintext.</text>
+  <text x="600" y="706" text-anchor="middle" class="sub">Agents never write business tables directly; authorization and invariants are enforced on the server and in PostgreSQL.</text>
+</svg>
