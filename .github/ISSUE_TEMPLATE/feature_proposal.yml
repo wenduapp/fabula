@@ -1,0 +1,30 @@
+---
+name: Feature proposal
+about: Propose a focused product or developer-experience improvement
+title: ""
+labels: enhancement
+assignees: ""
+---
+
+## Problem
+
+<!-- What user or developer problem are you trying to solve? -->
+
+## Proposed change
+
+<!-- Describe the smallest useful solution. -->
+
+## Alternatives considered
+
+<!-- What existing approaches did you consider? -->
+
+## Impact
+
+- [ ] API change
+- [ ] Database migration
+- [ ] Authentication or authorization change
+- [ ] Documentation or example update
+
+## Additional context
+
+<!-- Mockups, references, or prior discussion. No secrets or private data. -->
