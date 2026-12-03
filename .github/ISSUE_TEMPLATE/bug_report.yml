@@ -1,0 +1,33 @@
+---
+name: Bug report
+about: Report a reproducible problem
+title: ""
+labels: bug
+assignees: ""
+---
+
+## Summary
+
+<!-- What happened? -->
+
+## Expected behavior
+
+<!-- What did you expect? -->
+
+## Steps to reproduce
+
+1.
+2.
+3.
+
+## Environment
+
+- Fabula version or commit:
+- Node.js version:
+- Supabase environment (local/hosted):
+- OS and browser:
+- MCP client, if relevant:
+
+## Logs
+
+<!-- Redact API Keys, tokens, cookies, email addresses, and customer data. -->
