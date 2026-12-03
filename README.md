@@ -61,7 +61,7 @@ See [docs/architecture.md](docs/architecture.md) for the request flow, object mo
 ### 1. Install and test locally
 
 ```bash
-git clone [<https://github.com/wenduapp/fabula>] fabula
+git clone https://github.com/wenduapp/fabula.git
 cd fabula
 npm install
 npm run check
