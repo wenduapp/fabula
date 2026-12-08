@@ -1,4 +1,4 @@
-# Fabula 快速开始
+# Fabulabot 快速开始
 
 ## 1. 环境要求
 
@@ -6,7 +6,7 @@
 - 一个 Supabase 项目
 - 可访问 Supabase HTTPS 接口的网络
 
-Fabula 运行时不依赖第三方 npm 包。
+Fabulabot 运行时不依赖第三方 npm 包。
 
 ## 2. 本地运行测试
 
