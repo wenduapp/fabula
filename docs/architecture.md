@@ -2,7 +2,7 @@
 
 ## Design goals
 
-Fabula is a small, inspectable reference implementation for a specific problem: several agents collaborating on one long-running unit of work need a shared, deterministic state and traceable memory.
+Fabulabot is a small, inspectable reference implementation for a specific problem: several agents collaborating on one long-running unit of work need a shared, deterministic state and traceable memory.
 
 It deliberately does **not** provide model inference, a vector database, a general-purpose workflow scheduler, or automatic chat synchronization.
 
@@ -40,7 +40,7 @@ It deliberately does **not** provide model inference, a vector database, a gener
 
 ### MCP request
 
-The stdio bridge forwards newline-delimited JSON-RPC messages over HTTP. The Fabula endpoint supports:
+The stdio bridge forwards newline-delimited JSON-RPC messages over HTTP. The Fabulabot endpoint supports:
 
 - `initialize`
 - `notifications/initialized`
