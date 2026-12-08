@@ -1,6 +1,6 @@
 # Security
 
-Fabula is an open-source reference implementation. It has not received an independent security audit. Review it against your own threat model before storing confidential or regulated data.
+Fabulabot is an open-source reference implementation. It has not received an independent security audit. Review it against your own threat model before storing confidential or regulated data.
 
 ## Implemented controls
 

@@ -1,5 +1,5 @@
 {
-  "name": "fabula",
+  "name": "fabulabot",
   "version": "0.1.0",
   "description": "Shared working memory and deterministic state for multi-agent workflows",
   "license": "Apache-2.0",

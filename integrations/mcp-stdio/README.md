@@ -1,6 +1,6 @@
-# Fabula MCP stdio bridge
+# Fabulabot MCP stdio bridge
 
-A dependency-free Node.js 22 bridge for MCP clients that launch local stdio processes. It forwards newline-delimited JSON-RPC messages to Fabula's HTTP MCP endpoint and adds the `X-API-Key` header.
+A dependency-free Node.js 22 bridge for MCP clients that launch local stdio processes. It forwards newline-delimited JSON-RPC messages to Fabulabot's HTTP MCP endpoint and adds the `X-API-Key` header.
 
 ## Configure
 
@@ -39,8 +39,8 @@ In QwenWork, open **设置 → 连接器 → 自定义 MCP → 新增** and use:
 | Transport | `stdio` |
 | Command | `node` |
 | Arguments | absolute path to `fabula-mcp-stdio.mjs` |
-| `FABULA_MCP_URL` | your Fabula URL + `/api/mcp` |
-| `FABULA_API_KEY` | your Fabula API Key |
+| `FABULA_MCP_URL` | your Fabulabot URL + `/api/mcp` |
+| `FABULA_API_KEY` | your Fabulabot API Key |
 
 Start a new conversation after saving if the tools do not appear immediately.
 
@@ -95,15 +95,15 @@ Requires `events:write`, plus `memories:write` when a Memory is included. The ev
 ## Natural-language examples
 
 ```text
-请读取 Fabula 中 workspace_id 为 <ID>、workflow_id 为 <ID> 的当前 State。
+请读取 Fabulabot 中 workspace_id 为 <ID>、workflow_id 为 <ID> 的当前 State。
 ```
 
 ```text
-请在 Fabula 检索“当前项目状态和关键决策”，Workspace 是 <ID>，Workflow 是 <ID>。
+请在 Fabulabot 检索“当前项目状态和关键决策”，Workspace 是 <ID>，Workflow 是 <ID>。
 ```
 
 ```text
-请把以下进展写入 Fabula：
+请把以下进展写入 Fabulabot：
 Workspace：<ID>
 Workflow：<ID>
 事件类型：handoff.updated

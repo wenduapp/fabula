@@ -39,7 +39,7 @@
     },
     integration: {
       title: "接入指南",
-      description: "通过 API 或 MCP 将 Agent 接入 Fabula",
+      description: "通过 API 或 MCP 将 Agent 接入 Fabulabot",
       icon: "code",
     },
   };
@@ -376,21 +376,21 @@
   }
 
   function renderAuth() {
-    document.title = "Fabula 商业化 V1";
+    document.title = "Fabulabot 商业化 V1";
     root.innerHTML = `
       <main class="auth-page">
         <section class="auth-story">
           <div class="brand">
             <span class="brand-mark">F</span>
             <span class="brand-copy">
-              <span class="brand-name">Fabula</span>
+              <span class="brand-name">Fabulabot</span>
               <span class="brand-meta">商业化 V1</span>
             </span>
           </div>
           <div class="auth-story-content">
             <div class="auth-eyebrow">跨 Agent 共享工作记忆与状态平台</div>
             <h1 class="auth-title">跨 Agent 项目交接工作台</h1>
-            <p class="auth-subtitle">Fabula 将不同 Agent 产生的项目状态、关键事件与证据记忆汇聚到同一工作流，帮助团队在交接时继续推进，而不是重新开始。</p>
+            <p class="auth-subtitle">Fabulabot 将不同 Agent 产生的项目状态、关键事件与证据记忆汇聚到同一工作流，帮助团队在交接时继续推进，而不是重新开始。</p>
             <div class="feature-list">
               <div class="feature-item">
                 <span class="feature-icon">${icon("workflow", 16)}</span>
@@ -408,13 +408,13 @@
           </div>
           <div class="boundary-card">
             <div class="boundary-card-header">${icon("layers", 16)} 产品边界</div>
-            <p>Fabula 聚焦跨 Agent 的项目交接、共享状态与工作记忆，不做全量聊天记录同步，也不替代 Agent 本身的会话系统。</p>
+            <p>Fabulabot 聚焦跨 Agent 的项目交接、共享状态与工作记忆，不做全量聊天记录同步，也不替代 Agent 本身的会话系统。</p>
           </div>
         </section>
         <section class="auth-panel">
           <div class="auth-card">
             <div class="auth-card-heading">
-              <h2>进入 Fabula</h2>
+              <h2>进入 Fabulabot</h2>
               <p>匿名即可体验，也可以使用邮箱保存工作空间。</p>
             </div>
             <div class="auth-tabs" role="tablist" aria-label="登录方式">
@@ -466,7 +466,7 @@
                 <button class="button button-block" type="submit">匿名进入${icon("arrowRight", 15)}</button>
               </form>
             </div>
-            <p class="auth-footnote">继续即表示你了解 Fabula 仅保存项目交接所需的状态、事件与记忆。</p>
+            <p class="auth-footnote">继续即表示你了解 Fabulabot 仅保存项目交接所需的状态、事件与记忆。</p>
           </div>
         </section>
       </main>
@@ -545,7 +545,7 @@
             <div class="brand">
               <span class="brand-mark">F</span>
               <span class="brand-copy">
-                <span class="brand-name">Fabula</span>
+                <span class="brand-name">Fabulabot</span>
                 <span class="brand-meta">商业化 V1</span>
               </span>
             </div>
@@ -584,7 +584,7 @@
         <header class="mobile-topbar">
           <div class="brand">
             <span class="brand-mark">F</span>
-            <span class="brand-name">Fabula</span>
+            <span class="brand-name">Fabulabot</span>
           </div>
           <button class="icon-button" type="button" data-mobile-menu aria-label="打开导航" aria-expanded="false">${icon("menu", 20)}</button>
         </header>
@@ -604,7 +604,7 @@
       </div>
     `;
 
-    document.title = `${meta.title} · Fabula 商业化 V1`;
+    document.title = `${meta.title} · Fabulabot 商业化 V1`;
     bindAppShell();
     renderRoute();
   }
@@ -854,7 +854,7 @@
           </section>
           <div class="view-stack">
             <section class="panel">
-              <div class="panel-header"><div><h2>产品边界</h2><p>Fabula 专注于项目交接</p></div></div>
+              <div class="panel-header"><div><h2>产品边界</h2><p>Fabulabot 专注于项目交接</p></div></div>
               <div class="panel-body">
                 <ul class="boundary-list">
                   <li>${icon("checkCircle", 15)} 共享跨 Agent 的项目 State 与关键事件。</li>
@@ -1022,7 +1022,7 @@
             </div>
             <div class="form-group">
               <label for="workflow-subject">主体标识</label>
-              <input class="input" id="workflow-subject" name="subject_key" type="text" placeholder="例如：project:fabula" maxlength="160" required />
+              <input class="input" id="workflow-subject" name="subject_key" type="text" placeholder="例如：project:fabulabot" maxlength="160" required />
             </div>
             <div class="form-group full-width">
               <label for="workflow-initial-state">初始 State（JSON）</label>
@@ -1877,7 +1877,7 @@
     const mcpConfig = JSON.stringify(
       {
         mcpServers: {
-          fabula: {
+          fabulabot: {
             url: `${origin}/api/mcp`,
             headers: {
               "X-API-Key": "<你的 API Key>",
