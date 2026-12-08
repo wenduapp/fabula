@@ -655,6 +655,6 @@ export function createApp({ supabaseFetch = fetch } = {}) {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   createApp().listen(PORT, HOST, () => {
-    console.log(`Fabula Commercial V1 listening on ${HOST}:${PORT}`);
+    console.log(`Fabulabot Commercial V1 listening on ${HOST}:${PORT}`);
   });
 }
