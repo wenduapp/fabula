@@ -1,16 +1,16 @@
 <div align="center">
 
-# Fabula
+# Fabulabot
 
 **Shared working memory and deterministic state for multi-agent workflows.**
 
-Fabula gives multiple AI agents one place to share project state, append evidence-backed events, persist durable memory, and retrieve context. It is an open-source reference implementation, not another chat interface.
+Fabulabot gives multiple AI agents one place to share project state, append evidence-backed events, persist durable memory, and retrieve context. It is an open-source reference implementation, not another chat interface.
 
 [中文](#中文) · [Architecture](docs/architecture.md) · [MCP](integrations/mcp-stdio/README.md) · [Examples](examples/README.md) · [Contributing](CONTRIBUTING.md)
 
 </div>
 
-## Why Fabula?
+## Why Fabulabot?
 
 When several agents work on the same project, chat history is not enough:
 
@@ -20,7 +20,7 @@ When several agents work on the same project, chat history is not enough:
 - generated memories have no traceable source;
 - teams cannot see who changed what, when, or why.
 
-Fabula separates four concerns:
+Fabulabot separates four concerns:
 
 | Concept | Purpose |
 |---|---|
@@ -46,7 +46,7 @@ State is never edited directly. It is rebuilt by applying event `state_ops` in o
 
 ## Architecture
 
-![Fabula architecture](docs/architecture.svg)
+![Fabulabot architecture](docs/architecture.svg)
 
 See [docs/architecture.md](docs/architecture.md) for the request flow, object model, and security boundaries.
 
@@ -95,7 +95,7 @@ Anonymous demo sessions do not require enabling Supabase's anonymous Auth provid
 ### 3. Create your first shared workflow
 
 1. Enter a display name and choose **匿名进入**.
-2. Create a Workspace. Fabula seeds an example workflow with two events and two Memories.
+2. Create a Workspace. Fabulabot seeds an example workflow with two events and two Memories.
 3. Open **共享工作流** and select the example or create a workflow.
 4. Append an event with a summary, explicit `state_ops`, and optional Memory.
 5. Search the workflow to retrieve State, Memory, Events, and a `query_log_id`.
@@ -123,7 +123,7 @@ The evidence excerpt must appear verbatim in the event summary. This intentional
 
 ## MCP in 60 seconds
 
-Start Fabula, create an API Key in the UI, then configure the included stdio bridge:
+Start Fabulabot, create an API Key in the UI, then configure the included stdio bridge:
 
 ```bash
 export FABULA_MCP_URL="http://127.0.0.1:8081/api/mcp"
@@ -137,7 +137,7 @@ The bridge exposes three tools:
 - `nebula_search_context` — retrieve State, Memory, Events, and `query_log_id`
 - `nebula_append_event` — append an event, update State, and optionally write Memory
 
-The `nebula_` prefix is retained for compatibility with the original Nebula Lite prototype. It does not change Fabula's product identity.
+The `nebula_` prefix is retained for compatibility with the original Nebula Lite prototype. It does not change Fabulabot's product identity.
 
 See [integrations/mcp-stdio/README.md](integrations/mcp-stdio/README.md) for desktop-client and QwenWork configuration examples.
 
@@ -197,13 +197,13 @@ Paths are arrays, which avoids ambiguous dotted keys and prototype-pollution pat
 - Evidence must reference an Event in the same Workflow.
 - The browser never receives database credentials or full stored API Keys.
 
-Read [docs/security.md](docs/security.md) before exposing Fabula to untrusted users. This repository is a reference implementation and has not undergone an independent security audit.
+Read [docs/security.md](docs/security.md) before exposing Fabulabot to untrusted users. This repository is a reference implementation and has not undergone an independent security audit.
 
 ## Deployment
 
-Fabula can run on any Node.js 22 host that can reach Supabase over HTTPS. Set the environment variables, run `npm start`, and terminate TLS at a trusted reverse proxy. For production, add rate limiting, centralized logs, backups, monitoring, a durable session secret strategy, and a reviewed authentication policy.
+Fabulabot can run on any Node.js 22 host that can reach Supabase over HTTPS. Set the environment variables, run `npm start`, and terminate TLS at a trusted reverse proxy. For production, add rate limiting, centralized logs, backups, monitoring, a durable session secret strategy, and a reviewed authentication policy.
 
-QwenWork Pages can host the dynamic Node.js application, but Fabula is not tied to that platform. The included SQL migrations target Supabase PostgreSQL.
+QwenWork Pages can host the dynamic Node.js application, but Fabulabot is not tied to that platform. The included SQL migrations target Supabase PostgreSQL.
 
 ## Roadmap
 
@@ -217,7 +217,7 @@ QwenWork Pages can host the dynamic Node.js application, but Fabula is not tied 
 
 ## 中文
 
-Fabula 是一个面向多 Agent 协作的共享工作记忆与状态平台。它把项目状态、事件、长期记忆和证据关联起来，让不同 Agent 在不同会话中继续同一个任务，而不是每次从零开始。
+Fabulabot 是一个面向多 Agent 协作的共享工作记忆与状态平台。它把项目状态、事件、长期记忆和证据关联起来，让不同 Agent 在不同会话中继续同一个任务，而不是每次从零开始。
 
 适合场景包括行业研究、客户 POC、项目交付、内容生产、研发协作和运营执行。完整上手步骤见 [docs/getting-started.zh-CN.md](docs/getting-started.zh-CN.md)。
 
@@ -225,4 +225,4 @@ State 只能通过事件中的 `state_ops` 更新；Memory 必须关联 Event �
 
 ## License
 
-Fabula is released under the [Apache License 2.0](LICENSE). You may use, modify, and distribute it, including commercially, subject to the license terms. It is provided without warranty.
+Fabulabot is released under the [Apache License 2.0](LICENSE). You may use, modify, and distribute it, including commercially, subject to the license terms. It is provided without warranty.
